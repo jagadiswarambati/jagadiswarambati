@@ -4,7 +4,7 @@
 
 I'm a Computer Science student passionate about technology, problem-solving, and building practical solutions.
 
-I enjoy exploring **Web Development, App Development, Artificial Intelligence, RAG Systems**, and new technologies. I love participating in hackathons and turning ideas into real-world applications.
+I enjoy exploring **Web Development, App Development, Artificial Intelligence, RAG Systems**, and new technologies. I love participating in hackathons and turning ideas into real-world applications. GSA 2026
 
 ---
 
